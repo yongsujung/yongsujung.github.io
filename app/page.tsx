@@ -92,15 +92,6 @@ const manuscriptsUnderReview = [
   },
   {
     year: '2026',
-    authors: 'Park, H.-J.†, Kim, J.†, Cho, I., & Jung, Y.*',
-    title: 'Data-Driven Reliability-Based Design Optimization Using Latent Distribution Embedding and Conditional Normalizing Flows',
-    venue: 'Reliability Engineering & System Safety.',
-    metric: 'Revision in Progress',
-    journalMetric: 'IF 13.7 · JCR Top 1.8% · Q1',
-    note: '†These authors contributed equally · *Corresponding author',
-  },
-  {
-    year: '2026',
     authors: 'Kim, S., Hahn, B.*, & Jung, Y.*',
     title: 'Model Calibration for Lithium-Ion Battery Voltage Prediction Using a Single Particle Model with Electrolyte',
     venue: 'Journal of Energy Storage.',
@@ -155,6 +146,15 @@ const manuscriptsInPreparation = [
 ];
 
 const publications = [
+  {
+    year: '2026',
+    authors: 'Park, H.-J.†, Kim, J.†, Cho, I., & Jung, Y.*',
+    title: 'Data-driven reliability-based design optimization using latent distribution embedding and conditional normalizing flows.',
+    venue: 'Reliability Engineering & System Safety.',
+    metric: 'Accepted',
+    journalMetric: 'IF 13.7 · JCR Top 1.8% · Q1',
+    note: '†These authors contributed equally · *Corresponding author',
+  },
   {
     year: '2026',
     authors: 'Jung, Y., Kang, M., Kim, M., Lim, G., Choi, M. S., Kim, H.-U., & Kim, J.',
