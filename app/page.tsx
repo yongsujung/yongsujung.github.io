@@ -139,20 +139,20 @@ const manuscriptsInPreparation = [
 const publications = [
   {
     year: '2027',
-    authors: 'Park, H.-J.†, Kim, J.†, Cho, I., & Jung, Y.*',
-    title: 'Data-driven reliability-based design optimization using latent distribution embedding and conditional normalizing flows.',
-    venue: 'Reliability Engineering & System Safety, 282, 114042.',
-    metric: 'IF 13.7 · JCR Top 1.8% · Q1',
-    note: '†These authors contributed equally · *Corresponding author',
-  },
-  {
-    year: '2026',
     authors: 'Jung, Y.*, Choi, H., Lee, M., Lee, U., & Lee, I.*',
     title: 'Source-wise decomposition of predictive uncertainty in hierarchical heteroscedastic Gaussian processes for reliability analysis.',
     venue: 'Reliability Engineering & System Safety.',
     metric: 'Accepted',
     journalMetric: 'IF 13.7 · JCR Top 1.8% · Q1',
     note: '*Corresponding authors',
+  },
+  {
+    year: '2027',
+    authors: 'Park, H.-J.†, Kim, J.†, Cho, I., & Jung, Y.*',
+    title: 'Data-driven reliability-based design optimization using latent distribution embedding and conditional normalizing flows.',
+    venue: 'Reliability Engineering & System Safety, 282, 114042.',
+    metric: 'IF 13.7 · JCR Top 1.8% · Q1',
+    note: '†These authors contributed equally · *Corresponding author',
   },
   {
     year: '2026',
